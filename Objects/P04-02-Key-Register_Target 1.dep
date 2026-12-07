@@ -1,0 +1,42 @@
+Dependencies for Project 'P04-02-Key-Register', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (.\Start\core_cm3.c)(0x67BC2462)(--c99 --gnu --execute_only -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I .\Start -I .\User -I .\User\Hardware -I .\User\Common-ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x67BC2653)
+F (.\Start\core_cm3.h)(0x67BC2462)()
+F (.\Start\startup_stm32f10x_hd.s)(0x67BC2463)(--cpu Cortex-M3 -g --apcs=interwork -ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 538" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
+F (.\Start\stm32f10x.h)(0x67BC2463)()
+F (.\Start\system_stm32f10x.c)(0x67BC2463)(--c99 --gnu --execute_only -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I .\Start -I .\User -I .\User\Hardware -I .\User\Common-ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (Start\stm32f10x.h)(0x67BC2463)
+I (Start\core_cm3.h)(0x67BC2462)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x67BC2653)
+I (Start\system_stm32f10x.h)(0x67BC2463)
+F (.\Start\system_stm32f10x.h)(0x67BC2463)()
+F (.\User\main.c)(0x6A904839)(--c99 --gnu --execute_only -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I .\Start -I .\User -I .\User\Hardware -I .\User\Common-ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x67BC2654)
+I (.\User\Hardware\Key.h)(0x6A903628)
+I (.\Start\stm32f10x.h)(0x67BC2463)
+I (.\Start\core_cm3.h)(0x67BC2462)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x67BC2653)
+I (.\Start\system_stm32f10x.h)(0x67BC2463)
+I (.\User\Common\Delay.h)(0x67BC269F)
+I (.\User\Hardware\LED.h)(0x6A90488A)
+F (.\User\Hardware\LED.c)(0x6A904C60)(--c99 --gnu --execute_only -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I .\Start -I .\User -I .\User\Hardware -I .\User\Common-ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\led.o --omf_browse .\objects\led.crf --depend .\objects\led.d)
+I (User\Hardware\LED.h)(0x6A90488A)
+I (.\Start\stm32f10x.h)(0x67BC2463)
+I (.\Start\core_cm3.h)(0x67BC2462)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x67BC2653)
+I (.\Start\system_stm32f10x.h)(0x67BC2463)
+F (.\User\Hardware\Key.c)(0x6A904B5C)(--c99 --gnu --execute_only -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I .\Start -I .\User -I .\User\Hardware -I .\User\Common-ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+I (User\Hardware\Key.h)(0x6A903628)
+I (.\Start\stm32f10x.h)(0x67BC2463)
+I (.\Start\core_cm3.h)(0x67BC2462)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x67BC2653)
+I (.\Start\system_stm32f10x.h)(0x67BC2463)
+I (.\User\Common\Delay.h)(0x67BC269F)
+I (User\Hardware\LED.h)(0x6A90488A)
+F (.\User\Common\Delay.c)(0x67BC269E)(--c99 --gnu --execute_only -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I .\Start -I .\User -I .\User\Hardware -I .\User\Common-ID:\Software\Keil_v5\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (User\Common\Delay.h)(0x67BC269F)
+I (D:\Software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x67BC2653)
+I (.\Start\stm32f10x.h)(0x67BC2463)
+I (.\Start\core_cm3.h)(0x67BC2462)
+I (.\Start\system_stm32f10x.h)(0x67BC2463)
