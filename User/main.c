@@ -8,6 +8,5 @@ int main()
     Key_SW6_Init();
     Key_SW4_Init();
     Key_SW5_Init();
-
     while (1);
 }
